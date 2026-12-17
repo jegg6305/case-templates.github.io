@@ -1,0 +1,6 @@
+{
+  "name": "FIRE 3326 Fire Ecology — Canvas Course Homepage",
+  "description": "Responsive block-style Canvas LMS course homepage for FIRE 3326 Fire Ecology (Modules 1–3) with integrated Continue Where You Left Off resume tracking and Canvas HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
